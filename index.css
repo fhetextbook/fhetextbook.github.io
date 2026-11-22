@@ -289,7 +289,7 @@ span.textso{letter-spacing: 0.3em; word-spacing: 0.3em}
 span.textul{text-decoration:underline}
 span.textst{text-decoration:line-through}
 span.textcaps{font-variant:small-caps}
-pre.fancyvrb {white-space: pre-wrap; margin:0em;font-family:monospace,monospace;}
+pre.fancyvrb {white-space: pre; margin:0em;font-family:monospace,monospace;}
 .fancyvrblineno span {font-size:0.6rem;}
 .tcolorbox{margin-top:0.5em;margin-bottom: 0.5em;}
 .tcolorbox .lowerbox{margin-top:0pt;}
